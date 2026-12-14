@@ -1,0 +1,155 @@
+# Jens Madsen
+
+> Jens Madsen is a photographer and app maker. He builds small, fast, fun tools for your Mac, your AI and your coffee breaks. All his apps are free to use. Home page: https://smvueno.github.io/
+
+## Apps
+
+All apps are free to use (price 0, no account needed). Licence for all: free to use at home and at work, free to change and share with credit, but not free to sell (selling needs a deal). Made by Jens Madsen.
+
+- [J-MOUNT](https://smvueno.github.io/j-mount/): puts cloud drives and servers (Google Drive, SFTP, FTP, WebDAV, SMB) in Finder on a Mac as normal folders. A light menu-bar app built on rclone, with a built-in MCP server so AI agents like Claude can manage the drives safely. Costs nothing. macOS.
+- [J-SOCIAL](https://smvueno.github.io/J-SOCIAL/): all your Gmail, Instagram and WhatsApp accounts in one tiny native Mac app (about 4 MB, no Electron), with unread badges and notifications. Costs nothing. macOS.
+- [J-FRUITS](https://smvueno.github.io/j-fruits/): the squishy fruit merge game. Drop, swing and merge fruits all the way to the Watermelon. Costs nothing. Plays in the browser, works on phones and offline. Play directly at https://smvueno.github.io/j-fruits/play/
+- [J-SLIME](https://smvueno.github.io/j-slime/): a tiny black slime pet that lives on top of the Mac Dock. It squishes like real goo, can be grabbed and thrown, naps, and dances to whatever music the Mac plays. Costs nothing. macOS.
+
+## For builders
+
+- [J Telegram Bridge](https://github.com/smvueno/j-telegram-bridge): use Claude Code on your own Linux server from Telegram.
+- [Booking abilities for Amelia](https://smvueno.github.io/harudigi-amelia-mcp-abilities/): let AI agents check, book and manage appointments in a WordPress Amelia booking system.
+
+## Licence
+
+Free to use at home and at work, and free to change and share with credit to Jens Madsen. Selling the apps, or charging people to install, host or support them, needs a deal with Jens.
+
+## Support
+
+If an app helps you, you can tip Jens on Ko-fi: https://ko-fi.com/jensmadsen
+
+## Deals and contact
+
+Contact page: https://smvueno.github.io/ (the email button at the bottom builds the address). For commercial licences, reselling, bundling or paid installation and support, email Jens: jens@harudigi.com
+
+## More
+
+- GitHub: https://github.com/smvueno
+- Full text for AI: https://smvueno.github.io/llms-full.txt
+- Sitemap: https://smvueno.github.io/sitemap.xml
+
+-----
+
+# J-MOUNT
+
+> J-MOUNT is a free, light macOS menu-bar app that puts Google Drive, SFTP, FTP, WebDAV and Windows (SMB) shares in Finder as normal folders. It is built on rclone, uses the NFS client already in macOS (no kernel extension, no macFUSE, no FUSE-T), and has a built-in local MCP server so AI agents such as Claude Code can add drives, upload, share and read logs, with the user approving risky actions. By Jens Madsen. Version 0.1.5, Apple Silicon, tested on macOS 15. Not notarized.
+
+## For people
+
+- [Web page](https://smvueno.github.io/j-mount/): what it does, with short videos and an FAQ
+- [README](https://github.com/smvueno/j-mount/blob/main/README.md): features, first start, bring your own keys, security, build from source
+- [Download](https://github.com/smvueno/j-mount/releases/latest): J-MOUNT.zip for Apple Silicon Macs
+- [Security notes](https://github.com/smvueno/j-mount/blob/main/README.md#security): what is encrypted, and the honest limits
+
+## For AI agents
+
+- [AI access guide](https://github.com/smvueno/j-mount/blob/main/docs/ai-tool.md): levels (Off, Ask, Trusted), what asks the user, passwords, the audit log, every action
+- Connect Claude Code once: `claude mcp add --scope user jmount -- /Applications/J-MOUNT.app/Contents/MacOS/jmount mcp`
+- Three MCP tools: `jmount_status` (overview), `jmount_help` (actions), `jmount_do` (run one action). Tested with Claude Code; any MCP client that can start a local stdio server should work.
+- AI access is off until the user switches it on in App settings, AI on this Mac. It works only through a local socket, with no network port. The agent never sees passwords when it asks J-MOUNT to prompt the user. It can never delete files on a drive.
+
+## Licence and contact
+
+- Free to use, change and share, also at work, with credit to Jens Madsen. MIT with the Commons Clause: not free to sell, bundle, or charge clients for installing, hosting or supporting it.
+- [Licence text](https://github.com/smvueno/j-mount/blob/main/LICENSE)
+- Commercial licence: jens@harudigi.com
+- Support the project: https://ko-fi.com/jensmadsen
+
+## Optional
+
+- [Release notes](https://github.com/smvueno/j-mount/blob/main/RELEASE_NOTES.md)
+- [Contributing](https://github.com/smvueno/j-mount/blob/main/CONTRIBUTING.md)
+- [Issues](https://github.com/smvueno/j-mount/issues)
+
+-----
+
+# J-SOCIAL
+
+> J-SOCIAL is a free, native macOS app that keeps all your Gmail, Instagram and WhatsApp accounts in one small window (about 4 MB, no Electron), with unread badges and notifications. Made by Jens Madsen.
+
+- Page: https://smvueno.github.io/J-SOCIAL/
+- Code: https://github.com/smvueno/J-SOCIAL
+- Price: free. macOS only.
+- Licence: free to use at home or at work, change and share with credit to Jens Madsen. Selling it, or charging for hosting, installing or support, needs a deal.
+- Deals and licences: jens@harudigi.com
+- Tips: https://ko-fi.com/jensmadsen
+
+-----
+
+# J-FRUITS
+
+> J-FRUITS is a free, squishy fruit merge game that you play in your web browser. Drop fruits into the box, merge two of the same kind into a bigger one, and keep going from Cherry all the way up to the Watermelon. No download, no sign-up and no ads. It works on phones, tablets and computers, can be installed to the home screen, and keeps working offline. Made by Jens Madsen.
+
+## Play
+
+- [Play J-FRUITS](https://smvueno.github.io/j-fruits/play/): the game itself, starts right away
+- [Web page](https://smvueno.github.io/j-fruits/): what it is, a short gameplay clip and an FAQ
+
+## How to play
+
+- Drag to aim and let go to drop the fruit. Flick to throw it.
+- Two fruits of the same kind merge into the next one: Cherry, Strawberry, Grape, Clementine, Orange, Apple, Pineapple, Coconut, Pumpkin, Watermelon.
+- Power-ups: the Rainbow Star merges with any fruit, the Bomb bursts nearby fruits into lots of small ones, and the Tomato slurps up every fruit of one kind and spits them out together.
+- Merge in a chain to fill the juice and start a Frenzy for extra points.
+- The round ends when the fruits stay above the line for too long.
+- After a round, type a name (up to 10 letters) to put your score on the world ranking.
+
+## Install and offline
+
+- iPhone and iPad: open the game in Safari, tap Share, then Add to Home Screen.
+- Android and computers: tap the download button next to Play on the start screen, or use Install app in the browser menu.
+- After the first visit the game works offline. Scores saved offline are sent to the leaderboard later.
+
+## Licence and contact
+
+- Free to play and share, at home, at work and at events. Changing it and sharing your version for free is fine, with credit to Jens Madsen.
+- MIT licence with the Commons Clause: selling J-FRUITS, putting it in a paid product, or charging for hosting, installing or running it needs a deal.
+- [Licence text](https://github.com/smvueno/j-fruits/blob/main/LICENSE)
+- Deals and custom versions: jens@harudigi.com
+- Tip jar: https://ko-fi.com/jensmadsen
+- [Source code](https://github.com/smvueno/j-fruits)
+
+## More from Jens Madsen
+
+- [Home page](https://smvueno.github.io/): everything Jens makes, in one place
+- [J-MOUNT](https://smvueno.github.io/j-mount/): cloud drives and servers in Finder on your Mac, with AI control
+- [J-SOCIAL](https://smvueno.github.io/J-SOCIAL/): all your Gmail, Instagram and WhatsApp accounts in one tiny Mac app
+- [J-SLIME](https://smvueno.github.io/j-slime/): a tiny slime pet that lives on your Mac Dock and dances to your music
+- [J Telegram Bridge](https://github.com/smvueno/j-telegram-bridge): use Claude Code on your own server from Telegram
+- [GitHub](https://github.com/smvueno)
+
+-----
+
+# J-SLIME
+
+> A free desktop pet for Mac by Jens Madsen: a tiny black soft-body slime who lives on top of the macOS Dock, squishes like real goo, naps, can be grabbed and thrown, and dances to whatever music the Mac plays.
+
+- Page: https://smvueno.github.io/j-slime/
+- Code: https://github.com/smvueno/j-slime
+- Download: https://github.com/smvueno/j-slime/releases/latest/download/Slime.zip (the app inside is Slime.app)
+- Needs: a Mac with Apple silicon (M1 or newer) and macOS 15 or newer.
+- Privacy: no network code. He listens to system audio only to find the beat; nothing is recorded, saved or sent.
+
+## How to get it
+
+1. Download Slime.zip and unzip it.
+2. In Terminal run `xattr -dr com.apple.quarantine /Applications/Slime.app` (the app is not notarized, so macOS would call it damaged).
+3. Open Slime.app and allow Accessibility so he can find the Dock. Allow System Audio Recording if you want him to dance.
+
+To quit, right-click him and choose Quit. To remove him, drag Slime.app to the Trash.
+
+## Licence
+
+MIT + Commons Clause, Copyright (c) 2026 Jens Madsen. Free to use at home or at work, change and share with credit. Selling it, or charging for hosting, installing or support, needs a deal.
+
+## Contact
+
+Deals and licences: jens@harudigi.com
+Tips: https://ko-fi.com/jensmadsen
+More apps by Jens: https://smvueno.github.io/

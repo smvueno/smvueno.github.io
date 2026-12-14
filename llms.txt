@@ -4,10 +4,12 @@
 
 ## Apps
 
-- [J-MOUNT](https://smvueno.github.io/j-mount/): puts cloud drives and servers (Google Drive, SFTP, FTP, WebDAV, SMB) in Finder on a Mac as normal folders. A light menu-bar app built on rclone, with a built-in MCP server so AI agents like Claude can manage the drives safely. Free, macOS.
-- [J-SOCIAL](https://smvueno.github.io/J-SOCIAL/): all your Gmail, Instagram and WhatsApp accounts in one tiny native Mac app (about 4 MB, no Electron), with unread badges and notifications. Free, macOS.
-- [J-FRUITS](https://smvueno.github.io/j-fruits/): the squishy fruit merge game. Drop, swing and merge fruits all the way to the Watermelon. Plays free in the browser, works on phones and offline. Play directly at https://smvueno.github.io/j-fruits/play/
-- [J-SLIME](https://smvueno.github.io/j-slime/): a tiny black slime pet that lives on top of the Mac Dock. It squishes like real goo, can be grabbed and thrown, naps, and dances to whatever music the Mac plays. Free, macOS.
+All apps are free to use (price 0, no account needed). Licence for all: free to use at home and at work, free to change and share with credit, but not free to sell (selling needs a deal). Made by Jens Madsen.
+
+- [J-MOUNT](https://smvueno.github.io/j-mount/): puts cloud drives and servers (Google Drive, SFTP, FTP, WebDAV, SMB) in Finder on a Mac as normal folders. A light menu-bar app built on rclone, with a built-in MCP server so AI agents like Claude can manage the drives safely. Costs nothing. macOS.
+- [J-SOCIAL](https://smvueno.github.io/J-SOCIAL/): all your Gmail, Instagram and WhatsApp accounts in one tiny native Mac app (about 4 MB, no Electron), with unread badges and notifications. Costs nothing. macOS.
+- [J-FRUITS](https://smvueno.github.io/j-fruits/): the squishy fruit merge game. Drop, swing and merge fruits all the way to the Watermelon. Costs nothing. Plays in the browser, works on phones and offline. Play directly at https://smvueno.github.io/j-fruits/play/
+- [J-SLIME](https://smvueno.github.io/j-slime/): a tiny black slime pet that lives on top of the Mac Dock. It squishes like real goo, can be grabbed and thrown, naps, and dances to whatever music the Mac plays. Costs nothing. macOS.
 
 ## For builders
 
@@ -24,9 +26,10 @@ If an app helps you, you can tip Jens on Ko-fi: https://ko-fi.com/jensmadsen
 
 ## Deals and contact
 
-For commercial licences, reselling, bundling or paid installation and support, email Jens: jens@harudigi.com
+Contact page: https://smvueno.github.io/ (the email button at the bottom builds the address). For commercial licences, reselling, bundling or paid installation and support, email Jens: jens@harudigi.com
 
 ## More
 
 - GitHub: https://github.com/smvueno
+- Full text for AI: https://smvueno.github.io/llms-full.txt
 - Sitemap: https://smvueno.github.io/sitemap.xml
