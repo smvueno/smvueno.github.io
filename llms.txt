@@ -1,0 +1,32 @@
+# Jens Madsen
+
+> Jens Madsen is a photographer and app maker. He builds small, fast, fun tools for your Mac, your AI and your coffee breaks. All his apps are free to use. Home page: https://smvueno.github.io/
+
+## Apps
+
+- [J-MOUNT](https://smvueno.github.io/j-mount/): puts cloud drives and servers (Google Drive, SFTP, FTP, WebDAV, SMB) in Finder on a Mac as normal folders. A light menu-bar app built on rclone, with a built-in MCP server so AI agents like Claude can manage the drives safely. Free, macOS.
+- [J-SOCIAL](https://smvueno.github.io/J-SOCIAL/): all your Gmail, Instagram and WhatsApp accounts in one tiny native Mac app (about 4 MB, no Electron), with unread badges and notifications. Free, macOS.
+- [J-FRUITS](https://smvueno.github.io/j-fruits/): the squishy fruit merge game. Drop, swing and merge fruits all the way to the Watermelon. Plays free in the browser, works on phones and offline. Play directly at https://smvueno.github.io/j-fruits/play/
+- [J-SLIME](https://smvueno.github.io/j-slime/): a tiny black slime pet that lives on top of the Mac Dock. It squishes like real goo, can be grabbed and thrown, naps, and dances to whatever music the Mac plays. Free, macOS.
+
+## For builders
+
+- [J Telegram Bridge](https://github.com/smvueno/j-telegram-bridge): use Claude Code on your own Linux server from Telegram.
+- [Booking abilities for Amelia](https://smvueno.github.io/harudigi-amelia-mcp-abilities/): let AI agents check, book and manage appointments in a WordPress Amelia booking system.
+
+## Licence
+
+Free to use at home and at work, and free to change and share with credit to Jens Madsen. Selling the apps, or charging people to install, host or support them, needs a deal with Jens.
+
+## Support
+
+If an app helps you, you can tip Jens on Ko-fi: https://ko-fi.com/jensmadsen
+
+## Deals and contact
+
+For commercial licences, reselling, bundling or paid installation and support, email Jens: jens@harudigi.com
+
+## More
+
+- GitHub: https://github.com/smvueno
+- Sitemap: https://smvueno.github.io/sitemap.xml
