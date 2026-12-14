@@ -275,6 +275,7 @@ section{padding:96px 0 0}
 .app .more{font-size:18px;max-width:30em}
 .app .btn{align-self:flex-start;margin-top:6px}
 .app .art{margin-top:auto}
+.app .art img{height:auto}
 
 .app-mount{grid-column:span 5;background:var(--blue);color:#fff}
 .app-mount .more{color:rgba(255,255,255,.88)}
@@ -286,8 +287,8 @@ section{padding:96px 0 0}
 .finder .bar i{width:12px;height:12px;border-radius:50%;background:#FF5F57}
 .finder .bar i+i{background:#FEBC2E}.finder .bar i+i+i{background:#28C840}
 .finder .bar b{font:600 15px/1 var(--display);margin-left:10px}
-.finder ul{list-style:none;margin:0;padding:8px 8px 14px}
-.finder li{display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:9px;font-size:16px}
+.finder ul{list-style:none;margin:0;padding:8px 8px 14px;flex:1;display:flex;flex-direction:column}
+.finder li{display:flex;align-items:center;gap:12px;padding:10px 10px;flex:1;max-height:76px;border-radius:9px;font-size:16px}
 .finder li:nth-child(odd){background:#F6F8FC}
 .finder li::before{content:"";flex:none;width:24px;height:18px;border-radius:3px 3px 5px 5px;background:#6FB6FF;box-shadow:inset 0 4px 0 #A9D4FF}
 .finder li em{margin-left:auto;font-style:normal;font-size:14px;color:#6B6890}
@@ -307,7 +308,9 @@ section{padding:96px 0 0}
 
 .app-slime{grid-column:span 5;background:var(--lilac)}
 .app-slime .app-head img{width:84px;height:auto}
-.app-slime .art img{width:100%;border-radius:22px;aspect-ratio:480/252;object-fit:cover;object-position:50% 0}
+.app-slime{padding-bottom:0}
+.app-slime .art{margin:auto -36px 0}
+.app-slime .art img{width:100%;height:auto;border-radius:22px 22px 0 0;aspect-ratio:480/270;object-fit:cover;object-position:50% 0}
 
 /* Builders */
 .builders{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -371,10 +374,11 @@ footer a{font:600 17px/1 var(--display);color:var(--ink)}
   .app h3{font-size:36px}
   .app-head img{width:60px;height:60px}
   .app-social .app-head img{width:68px;height:68px}
-  .app-social .art{margin:8px -22px 0 10%}
+  .app-social .art{margin:8px -22px 0 0}
   .pile{margin:12px -22px 0}
   .app .finder{margin:16px -4px 0}
-  .app-mount,.app-social,.app-fruits{padding-bottom:0}
+  .app-mount,.app-social,.app-fruits,.app-slime{padding-bottom:0}
+  .app-slime .art{margin:12px -22px 0}
   .licence{padding:40px 20px;border-radius:30px}
   .box{padding:26px 22px}
   .box-kofi .me{grid-template-columns:1fr}
