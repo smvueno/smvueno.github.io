@@ -1,12 +1,14 @@
 // App card animations. They run only while a card is on screen, and never for people who asked their device for less motion.
 (function () {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window);
+  var slime = videoRunner(document.querySelector('#j-slime video'), document.querySelector('#j-slime .vbtn'), !still);
+  if (still) return;
   document.documentElement.classList.add('anim');
 
   var runners = {
     'j-mount': mountRunner(document.querySelector('#j-mount .panel')),
     'j-social': stepRunner(document.querySelector('#j-social .shot'), [2000, 3500, 3500, 3500, 2500]),
-    'j-slime': videoRunner(document.querySelector('#j-slime video'), document.querySelector('#j-slime .vbtn'))
+    'j-slime': slime
   };
   // A card runs while it is on screen and the tab is visible.
   var cards = document.querySelectorAll('.app'), seen = {};
@@ -21,19 +23,21 @@
   cards.forEach(function (a) { io.observe(a); });
   document.addEventListener('visibilitychange', function () { cards.forEach(apply); });
 
-  // Plays while on screen unless the visitor paused it with the button.
-  function videoRunner(v, btn) {
-    var onscreen = false;
-    function sync() {
-      if (onscreen && btn.getAttribute('aria-pressed') !== 'true') v.play().catch(function () {}); else v.pause();
+  // The button always works. With the card runner the video plays while on screen unless the visitor paused it;
+  // without it (reduced motion) the video only plays when the visitor presses play.
+  function videoRunner(v, btn, auto) {
+    var onscreen = !auto;
+    function paused() { return btn.getAttribute('aria-pressed') === 'true'; }
+    function show(p) {
+      btn.setAttribute('aria-pressed', p);
+      btn.setAttribute('aria-label', p ? 'Play J-SLIME video' : 'Pause J-SLIME video');
     }
+    function sync() {
+      if (onscreen && !paused()) { v.preload = 'auto'; v.play().catch(function () {}); } else v.pause();
+    }
+    show(!auto);
     btn.hidden = false;
-    btn.addEventListener('click', function () {
-      var paused = btn.getAttribute('aria-pressed') !== 'true';
-      btn.setAttribute('aria-pressed', paused);
-      btn.setAttribute('aria-label', paused ? 'Play J-SLIME video' : 'Pause J-SLIME video');
-      sync();
-    });
+    btn.addEventListener('click', function () { show(!paused()); sync(); });
     return function (on) { onscreen = on; sync(); };
   }
 
