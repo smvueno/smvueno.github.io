@@ -280,18 +280,29 @@ section{padding:96px 0 0}
 .app-mount{grid-column:span 5;background:var(--blue);color:#fff}
 .app-mount .more{color:rgba(255,255,255,.88)}
 .app-mount{padding-bottom:0}
-.app .finder{flex:1;margin:18px -6px 0;background:#fff;color:var(--ink);border-radius:16px 16px 0 0;box-shadow:0 -10px 40px rgba(10,30,90,.35);overflow:hidden;display:flex;flex-direction:column}
-.finder .status{margin-top:auto;padding:12px 16px;border-top:1px solid #E1E5EE;font-size:14px;color:#6B6890;display:flex;align-items:center;gap:8px}
-.finder .status::before{content:"";width:8px;height:8px;border-radius:50%;background:#28C840}
-.finder .bar{display:flex;align-items:center;gap:7px;padding:12px 14px;background:#F1F3F8;border-bottom:1px solid #E1E5EE}
-.finder .bar i{width:12px;height:12px;border-radius:50%;background:#FF5F57}
-.finder .bar i+i{background:#FEBC2E}.finder .bar i+i+i{background:#28C840}
-.finder .bar b{font:600 15px/1 var(--display);margin-left:10px}
-.finder ul{list-style:none;margin:0;padding:8px 8px 14px;flex:1;display:flex;flex-direction:column}
-.finder li{display:flex;align-items:center;gap:12px;padding:10px 10px;flex:1;max-height:76px;border-radius:9px;font-size:16px}
-.finder li:nth-child(odd){background:#F6F8FC}
-.finder li::before{content:"";flex:none;width:24px;height:18px;border-radius:3px 3px 5px 5px;background:#6FB6FF;box-shadow:inset 0 4px 0 #A9D4FF}
-.finder li em{margin-left:auto;font-style:normal;font-size:14px;color:#6B6890}
+.app .panel{flex:1;margin:18px -6px 0;padding:18px 22px 20px;background:#F8F8FA;color:#1D1D1F;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px rgba(10,30,90,.35);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;display:flex;flex-direction:column}
+.panel .ph{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.panel .ph b{font-size:18px;font-weight:700;letter-spacing:.02em}
+.panel .ph-act{margin-left:auto;font-size:24px;line-height:1;color:#55555C;font-weight:300}
+.panel .ph-act.dots{margin-left:18px;font-size:20px;font-weight:700;letter-spacing:-1px}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{display:flex;align-items:center;gap:14px;min-height:52px;font-size:17px;color:#7A7A80}
+.panel li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#A1A1A6}
+.panel li.on{color:#1D1D1F}.panel li.on::before{background:#26A269}
+.panel li small{display:block;font-size:13.5px;color:#6E6E73;margin-top:1px}
+.panel .sw{margin-left:auto;flex:none;position:relative;width:46px;height:28px;border-radius:14px;background:#636366}
+.panel .sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.panel li.on .sw{background:#26A269}.panel li.on .sw::after{left:21px}
+.panel .pg{height:6px;margin:16px 0 14px;border-top:1px solid #E3E3E8;padding-top:14px;box-sizing:content-box;background:#E5E5EA content-box;border-radius:0 0 3px 3px;position:relative}
+.panel .pg i{position:absolute;left:0;bottom:0;height:6px;width:11%;border-radius:3px;background:#2C6BED;animation:jm-move 9s ease-in-out infinite alternate}
+@keyframes jm-move{to{width:68%}}
+@media (prefers-reduced-motion:reduce){.panel .pg i{animation:none}}
+.panel p{display:flex;align-items:center;margin:0;font-size:16px}
+.panel .mv{margin-bottom:8px}
+.panel .all{margin-left:auto;color:#2C6BED}
+.panel .fl{padding:5px 0}
+.panel .fl b{color:#2C6BED;width:24px;display:inline-block}
+.panel .fl em{margin-left:auto;font-style:normal;color:#6E6E73}
 
 .app-social{grid-column:span 7;background:#1B1A20;color:#fff;padding-bottom:0}
 .app-social .more{color:rgba(255,255,255,.8)}
@@ -376,7 +387,7 @@ footer a{font:600 17px/1 var(--display);color:var(--ink)}
   .app-social .app-head img{width:68px;height:68px}
   .app-social .art{margin:8px -22px 0 0}
   .pile{margin:12px -22px 0}
-  .app .finder{margin:16px -4px 0}
+  .app .panel{margin:16px -4px 0;padding:16px 18px 18px}
   .app-mount,.app-social,.app-fruits,.app-slime{padding-bottom:0}
   .app-slime .art{margin:12px -22px 0}
   .licence{padding:40px 20px;border-radius:30px}
@@ -444,16 +455,18 @@ footer a{font:600 17px/1 var(--display);color:var(--ink)}
       <p class="lead">Your cloud drives and servers, right in Finder.</p>
       <p class="more">A light menu-bar app built on rclone. It even has its own MCP server, so AI agents like Claude can manage your drives safely.</p>
       <a class="btn btn-white" href="https://smvueno.github.io/j-mount/" aria-label="Get J-MOUNT">Get it</a>
-      <div class="art finder">
-        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Mounts</b></div>
-        <ul aria-label="Drives J-MOUNT can open in Finder">
-          <li><span>My Drive</span><em>Google Drive</em></li>
-          <li><span>Studio server</span><em>SFTP</em></li>
-          <li><span>Website</span><em>FTP</em></li>
-          <li><span>Nextcloud</span><em>WebDAV</em></li>
-          <li><span>Office share</span><em>SMB</em></li>
+      <div class="art panel" role="img" aria-label="The J-MOUNT menu-bar panel: each drive (Google Drive, SFTP, FTP, WebDAV, SMB and more) has its own on and off switch, with files moving below">
+        <div class="ph"><svg viewBox="0 0 26 18" width="26" height="18" aria-hidden="true"><path d="M6.5 17.5h13a5.2 5.2 0 0 0 .7-10.35A7.6 7.6 0 0 0 5.6 8.2a4.7 4.7 0 0 0 .9 9.3z" fill="currentColor"/><text x="13" y="15.2" text-anchor="middle" font-size="9" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">J</text></svg><b>MOUNT</b><span class="ph-act" aria-hidden="true">+</span><span class="ph-act dots" aria-hidden="true">&middot;&middot;&middot;</span></div>
+        <ul>
+          <li class="on"><span>Photo Archive<small>3.2 GB cached</small></span><i class="sw"></i></li>
+          <li class="on"><span>Office server<small>2.0 GB cached</small></span><i class="sw"></i></li>
+          <li><span>Weddings 2024</span><i class="sw"></i></li>
+          <li><span>Backups</span><i class="sw"></i></li>
         </ul>
-        <p class="status">5 drives connected</p>
+        <div class="pg"><i></i></div>
+        <p class="mv"><span>Moving 7 files &middot; 17 s left</span><span class="all">All activity &rsaquo;</span></p>
+        <p class="fl"><span><b>&darr;</b>DSC04212.ARW</span><em>35%</em></p>
+        <p class="fl"><span><b>&uarr;</b>DSC04211.ARW</span><em>62%</em></p>
       </div>
     </article>
 
