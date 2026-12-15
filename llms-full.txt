@@ -8,7 +8,7 @@ All apps are free to use (price 0, no account needed). Licence for all: free to 
 
 - [J-MOUNT](https://smvueno.github.io/j-mount/): puts cloud drives and servers (Google Drive, SFTP, FTP, WebDAV, SMB) in Finder on a Mac as normal folders. A light menu-bar app built on rclone, with a built-in MCP server so AI agents like Claude can manage the drives safely. Costs nothing. macOS.
 - [J-SOCIAL](https://smvueno.github.io/J-SOCIAL/): all your Gmail, Instagram and WhatsApp accounts in one tiny native Mac app (about 4 MB, no Electron), with unread badges and notifications. Costs nothing. macOS.
-- [J-FRUITS](https://smvueno.github.io/j-fruits/): the squishy fruit merge game. Drop, swing and merge fruits all the way to the Watermelon. Costs nothing. Plays in the browser, works on phones and offline. Play directly at https://smvueno.github.io/j-fruits/play/
+- [J-FRUITS](https://smvueno.github.io/j-fruits/): the fruit merge game you can throw. Drop or throw the fruit and merge them up to the Watermelon. Costs nothing. Plays in the browser, works on phones and offline. Play directly at https://smvueno.github.io/j-fruits/play/
 - [J-SLIME](https://smvueno.github.io/j-slime/): a tiny black slime pet that lives on top of the Mac Dock. It squishes like real goo, can be grabbed and thrown, naps, and dances to whatever music the Mac plays. Costs nothing. macOS.
 
 ## For builders
@@ -84,7 +84,7 @@ Contact page: https://smvueno.github.io/ (the email button at the bottom builds 
 
 # J-FRUITS
 
-> J-FRUITS is a free, squishy fruit merge game that you play in your web browser. Drop fruits into the box, merge two of the same kind into a bigger one, and keep going from Cherry all the way up to the Watermelon. No download, no sign-up and no ads. It works on phones, tablets and computers, can be installed to the home screen, and keeps working offline. Made by Jens Madsen.
+> J-FRUITS is a free fruit merge game you can throw, played in your web browser. Drop or throw the fruit into the box, merge two of the same kind into a bigger one, and keep going from Cherry all the way up to the Watermelon. No download, no sign-up and no ads. It works on phones, tablets and computers, can be installed to the home screen, and keeps working offline. Made by Jens Madsen.
 
 ## Play
 
