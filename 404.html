@@ -9,29 +9,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <style>
-:root{--ink:#201C3F;--ink-soft:#4A4670;--blue:#2F6BFF;--sun:#FFD23F;--display:"Fredoka","Arial Rounded MT Bold",ui-rounded,system-ui,sans-serif}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;color:var(--ink);
-  font:18px/1.55 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
-  background:radial-gradient(700px 500px at 0% 0%,#BFEDE6 0%,transparent 60%),radial-gradient(700px 500px at 100% 10%,#D8CCFF 0%,transparent 60%),radial-gradient(600px 500px at 80% 100%,#FFD8C8 0%,transparent 60%),#E9EEFF}
+body{min-height:100vh;display:grid;place-items:center;padding:24px}
 main{max-width:560px;text-align:center}
-img{width:170px;height:auto;margin:0 auto 8px;display:block}
+img{width:170px;height:auto;margin:0 auto 8px}
 h1{font:700 clamp(44px,8vw,64px)/1.05 var(--display);margin:0 0 12px}
 p{margin:0 0 28px;color:var(--ink-soft)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:12px}
-.home{display:inline-block;font:600 18px/1 var(--display);text-decoration:none;padding:16px 26px;border-radius:999px;background:var(--ink);color:#fff;box-shadow:0 5px 0 rgba(32,28,63,.25)}
 ul{list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-ul a{display:block;font:600 17px/1 var(--display);text-decoration:none;color:var(--ink);background:rgba(255,255,255,.75);padding:12px 18px;border-radius:999px}
+ul a{display:block;font:600 17px/1 var(--display);text-decoration:none;color:var(--ink);background:rgba(255,255,255,.75);padding:12px 18px;border-radius:var(--r-pill)}
 ul a:hover{background:#fff}
 </style>
 </head>
-<body>
+<body class="hero-bg">
 <main>
   <img src="/img/slime-surprised.webp" alt="J-SLIME looking surprised" width="310" height="200">
   <h1>Oops, nothing here</h1>
   <p>This page doesn't exist, or it moved. But no worries, the good stuff is just one click away 😊</p>
-  <a class="home" href="/">Back to the home page</a>
+  <a class="btn" href="/">Back to the home page</a>
   <ul aria-label="My apps">
     <li><a href="/j-mount/">J-MOUNT</a></li>
     <li><a href="/J-SOCIAL/">J-SOCIAL</a></li>
