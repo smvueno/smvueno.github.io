@@ -5,6 +5,15 @@
   if (still) return;
   document.documentElement.classList.add('anim');
 
+  // The Dock slime squishes once each time the pointer or keyboard reaches him, and always finishes the squish.
+  var blob = document.querySelector('.slime');
+  function squish() { blob.classList.add('squish'); }
+  blob.addEventListener('pointerenter', squish);
+  blob.addEventListener('focus', squish);
+  function done(e) { if (e.animationName === 'squish') blob.classList.remove('squish'); }
+  blob.addEventListener('animationend', done);
+  blob.addEventListener('animationcancel', done);
+
   var runners = {
     'j-mount': mountRunner(document.querySelector('#j-mount .panel')),
     'j-social': stepRunner(document.querySelector('#j-social .shot'), [2000, 3500, 3500, 3500, 2500]),
