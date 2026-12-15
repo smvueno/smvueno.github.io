@@ -1,11 +1,3 @@
-// Email links are put together here, in the browser, so bots that harvest addresses from page source find none.
-// Search engines and AI crawlers still read the whole page.
-document.querySelectorAll('[data-mail]').forEach(function (el) {
-  var p = el.getAttribute('data-mail').split('|'), addr = p[0] + '@' + p[1];
-  el.href = 'mailto:' + addr + (p[2] ? '?subject=' + encodeURIComponent(p[2]) : '');
-  if (el.hasAttribute('data-mail-label')) el.textContent = el.getAttribute('data-mail-label').replace('{email}', addr);
-});
-
 // App card animations. They run only while a card is on screen, and never for people who asked their device for less motion.
 (function () {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;

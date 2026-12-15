@@ -26,7 +26,7 @@ If an app helps you, you can tip Jens on Ko-fi: https://ko-fi.com/jensmadsen
 
 ## Deals and contact
 
-Contact page: https://smvueno.github.io/ (the email button at the bottom builds the address). For commercial licences, reselling, bundling or paid installation and support, email Jens: jens@harudigi.com
+Contact page: https://smvueno.github.io/ (the email button at the bottom opens a message to the address). For commercial licences, reselling, bundling or paid installation and support, email Jens: jens@harudigi.com
 
 ## More
 

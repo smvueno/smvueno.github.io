@@ -83,6 +83,7 @@ section{padding:96px 0 0}
 .app .lead{font:600 clamp(26px,2.6vw,32px)/1.15 var(--display);max-width:16em}
 .app .more{font-size:18px;max-width:30em}
 .app .btn{align-self:flex-start;margin-top:6px}
+.app-note{font-size:15px;line-height:1.4;max-width:30em;margin-top:-6px}
 .app .art{margin-top:auto}
 .app .art img{height:auto}
 
